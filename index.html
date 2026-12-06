@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Почему он не пишет первым? Тест Инны Миррев</title>
+<meta name="description" content="Тест на 2 минуты: какой сценарий включается у тебя в переписке и что с ним делать. Инна Миррев, психолог">
+<meta property="og:title" content="Почему он не пишет первым? Тест на 2 минуты">
+<meta property="og:description" content="Смешной совет, который лучше не повторять, и серьёзный разбор: какой сценарий включается у тебя в переписке">
+<meta name="theme-color" content="#121019">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121019; --bg2:#1b1824; --card:#221e2d; --line:#332d40;
+  --ink:#f6f1f4; --mute:#b7adbd; --dim:#8a8092;
+  --pink:#ff4f87; --pink2:#ff7aa5; --pinkbg:rgba(255,79,135,.14);
+  --in:#2b2638; --out:#ff4f87;
+  --r:20px; --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.55 Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:100vh;
+  background-image:radial-gradient(120% 60% at 80% -10%,rgba(255,79,135,.16),transparent 60%),radial-gradient(90% 50% at -10% 110%,rgba(120,90,200,.12),transparent 60%);background-attachment:fixed}
+.wrap{max-width:560px;margin:0 auto;padding:20px 18px 48px}
+h1,h2,h3{font-weight:800;line-height:1.15;text-wrap:balance;letter-spacing:-.01em}
+p{text-wrap:pretty}
+.who{display:flex;gap:12px;align-items:center;margin-bottom:26px}
+.ava{flex:0 0 58px;width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--pink);background:#000}
+.from{display:flex;align-items:center;gap:8px}
+.from img{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.ph{display:block;width:calc(100% + 40px);margin:-22px -20px 18px;height:300px;object-fit:cover;object-position:50% 12%;border-radius:var(--r) var(--r) 0 0;background:#d9c7b4}
+.duo{display:grid;grid-template-columns:38% minmax(0,1fr);gap:16px;align-items:center}
+.duo img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 0;border-radius:14px;background:#d9c7b4}
+.who b{display:block;font-weight:700;font-size:15px;line-height:1.3}
+.who span{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.pill{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:10px}
+.pill.soft{background:var(--pinkbg);color:var(--pink2)}
+.screen{display:none}
+.screen.on{display:block;animation:rise .45s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* старт */
+.status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:18px}
+.status i{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.15)}
+.hero{display:block;width:100%;height:240px;object-fit:cover;object-position:50% 22%;border-radius:var(--r);margin:4px 0 20px;background:#0b0b10}
+#start h1{font-size:clamp(34px,9vw,46px);margin:14px 0 8px}
+.aside{font-style:italic;color:var(--mute);font-size:16px;margin-bottom:22px}
+.lead{font-size:17px;color:var(--ink);margin-bottom:12px}
+.lead + .lead{color:var(--mute)}
+.btn{display:block;width:100%;border:0;cursor:pointer;font:800 18px/1 Montserrat,system-ui,sans-serif;color:#fff;background:var(--pink);padding:20px 22px;border-radius:16px;text-align:center;text-decoration:none;transition:transform .16s var(--ease),background .2s}
+.btn:active{transform:scale(.97)}
+.btn:hover{background:#ff3d79}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink);font-weight:600;font-size:16px;padding:16px}
+.fine{font-size:13px;color:var(--dim);text-align:center;margin-top:14px}
+
+/* вопросы */
+.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin:4px 0 8px}
+.bar b{display:block;height:100%;width:0;background:var(--pink);border-radius:6px;transition:width .5s var(--ease)}
+.qn{font-size:13px;color:var(--dim);margin-bottom:22px}
+.chat{display:flex;flex-direction:column;gap:10px;min-height:120px}
+.from{font-size:13px;color:var(--dim);margin-left:2px}
+.bub{align-self:flex-start;max-width:92%;background:var(--in);border-radius:20px 20px 20px 6px;padding:14px 17px;font-weight:600;font-size:18px;line-height:1.4}
+.typing{align-self:flex-start;background:var(--in);border-radius:20px 20px 20px 6px;padding:16px 18px;display:flex;gap:5px}
+.typing i{width:8px;height:8px;border-radius:50%;background:var(--mute);animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.opts{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin-top:22px}
+.opt{max-width:92%;text-align:left;border:1.5px solid rgba(255,79,135,.55);background:transparent;color:var(--ink);font:500 16px/1.4 Montserrat,system-ui,sans-serif;padding:13px 16px;border-radius:20px 20px 6px 20px;cursor:pointer;transition:background .18s,transform .16s var(--ease),border-color .18s;opacity:0;animation:rise .4s var(--ease) both}
+.opt:hover{border-color:var(--pink)}
+.opt:active{transform:scale(.97)}
+.opt.picked{background:var(--out);border-color:var(--out);color:#fff}
+.opts.lock .opt:not(.picked){opacity:.25 !important;pointer-events:none}
+.back{background:none;border:0;color:var(--dim);font:500 14px Montserrat,sans-serif;margin-top:22px;cursor:pointer;padding:6px 0}
+
+/* результат */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;margin-bottom:14px}
+.joke p{font-size:17px;margin-top:12px}
+.joke .note{font-size:13px;color:var(--dim);font-style:italic;margin-top:10px}
+.serious h2{font-size:clamp(28px,7.5vw,36px);margin:12px 0 6px}
+.arch{font-size:14px;color:var(--pink2);margin-bottom:6px}
+.serious h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:22px 0 8px;font-weight:700}
+.serious p{font-size:16.5px}
+.quote{border-left:3px solid var(--pink);padding:2px 0 2px 14px;color:var(--ink)}
+.step{background:var(--pinkbg);border-radius:14px;padding:14px 16px;margin-top:10px;font-weight:600}
+.boundary{font-size:15px;color:var(--mute)}
+.months li{font-weight:700;font-style:italic}
+.slogan{font-weight:800;font-size:clamp(20px,5.5vw,24px);line-height:1.2;margin:18px 0 12px;text-wrap:balance}
+.bridge{margin-top:16px;font-size:16px;color:var(--pink2);font-weight:600}
+.cta{background:linear-gradient(160deg,#2c2034,#221e2d);border-color:rgba(255,79,135,.35)}
+.cta h2{font-size:clamp(24px,6.5vw,30px);margin:10px 0 10px}
+.cta ul{list-style:none;margin:12px 0 18px}
+.cta li{position:relative;padding-left:22px;margin-bottom:8px;font-size:16px}
+.cta li:before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--pink)}
+.word{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--bg);border:1.5px dashed rgba(255,79,135,.6);border-radius:14px;padding:12px 14px;margin-bottom:14px}
+.word b{font-size:24px;letter-spacing:.12em;color:var(--pink2)}
+.word button{border:0;background:var(--line);color:var(--ink);font:600 14px Montserrat,sans-serif;padding:9px 12px;border-radius:10px;cursor:pointer}
+.row{display:flex;gap:10px;margin-top:10px}
+.row .btn{flex:1}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#fff;color:#121019;font-weight:600;font-size:14px;padding:10px 16px;border-radius:12px;opacity:0;transition:.25s var(--ease);pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.end{text-align:center;color:var(--dim);font-size:14px;margin-top:22px}
+@media (min-width:700px){.wrap{padding-top:44px}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.opt{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="who">
+    <img class="ava" src="img/avatar.jpg" alt="Инна Миррев" width="58" height="58">
+    <div><b>Инна Миррев</b><span>семейный психолог-сексолог, кандидат психологических наук</span></div>
+  </div>
+
+  <!-- СТАРТ -->
+  <section id="start" class="screen on">
+    <div class="status"><i></i>он был в сети 5 минут назад</div>
+    <span class="pill">Тест на 2 минуты</span>
+    <h1>Почему он не пишет первым?</h1>
+    <p class="aside">(смеяться можно, в конце будет серьёзно и немножко неприлично)</p>
+    <img class="hero" src="img/fata.jpg" alt="Инна Миррев в фате и короне">
+    <p class="lead">Любушечки мои, пока ты гипнотизируешь его «был в сети», жизнь проходит мимо. Давай посмотрим, что в это время происходит с тобой</p>
+    <p class="lead">7 вопросов про переписку. В конце совет, который лучше не повторять, честный разбор твоего сценария и одно неприличное предложение</p>
+    <button class="btn" id="go" style="margin-top:22px">Начать тест</button>
+    <p class="fine">Ответы никуда не отправляются. Результат только у тебя на экране</p>
+  </section>
+
+  <!-- ВОПРОСЫ -->
+  <section id="quiz" class="screen" aria-live="polite">
+    <div class="bar"><b id="barFill"></b></div>
+    <div class="qn" id="qn"></div>
+    <div class="chat" id="chat"></div>
+    <div class="opts" id="opts"></div>
+    <button class="back" id="back">← назад</button>
+  </section>
+
+  <!-- РЕЗУЛЬТАТ -->
+  <section id="result" class="screen"></section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== НАСТРОЙКИ ===== */
+// Личный Telegram Инны (без @). Пока пусто, кнопка ведёт в канал
+const LICHKA = "";
+const KANAL = "https://t.me/InnaMirred_love";
+const CODE_WORD = "КЛУБ";
+
+/* Архитектуры выбора Мирред:
+ tsep тревожно-цепляющаяся · skan тревожно-сканирующая · zamor избегающе-замороженная · obesc избегающе-обесценивающая
+ kach дезорганизованно-качельная · spas дезорганизованно-спасательная · kontr контролирующе-доминирующая · narc нарциссически-компенсаторная */
+const ORDER = ["tsep","skan","zamor","obesc","kach","spas","kontr","narc"];
+
+const Q = [
+ {q:"Он был в сети 5 минут назад и не ответил. Ты…", a:[
+  ["Скидываешь скрин подруге: «Что это значит?» И перечитываешь переписку с самого начала","tsep"],
+  ["Отмечаешь про себя: «Уже второй раз так. Запомнила»","skan"],
+  ["Выдыхаешь. Можно пока не отвечать на его вопрос","zamor"],
+  ["Думаешь: наверное, ему сейчас тяжело. Надо его поддержать","spas"]]},
+ {q:"Он ответил через 6 часов. Одно слово: «ок». Твоя реакция?", a:[
+  ["«Ок» без точки. Значит, не злится. Или злится? Надо понять","tsep"],
+  ["Отвечаешь ему ровно через 6 часов. Тоже одним словом. Чтобы знал","kontr"],
+  ["«Ну и ладно. Он мне всё равно не особо»","obesc"],
+  ["Сначала «да пошёл он», через час пишешь ему длинное сообщение","kach"]]},
+ {q:"Мужчина пишет каждый день: «доброе утро», «как прошёл день», «хочу увидеть»", a:[
+  ["Подозрительно. Где-то подвох. Что ему от меня надо?","skan"],
+  ["Мило. Но скучно, как инструкция к чайнику","obesc"],
+  ["Почему-то хочется отвечать всё короче и всё реже","zamor"],
+  ["Наконец-то. Именно такого внимания я и заслуживаю","narc"]]},
+ {q:"Ты написала ему первой. Через минуту ты…", a:[
+  ["Уже жалеешь: навязалась, что он теперь подумает…","tsep"],
+  ["Удаляешь сообщение, пока он не прочитал","kach"],
+  ["Следишь: когда прочитает, сколько будет печатать, что значат его скобочки","skan"],
+  ["Ты? Первой? Никогда. Пусть добивается","narc"]]},
+ {q:"Он пропал на неделю и вернулся: «Привет, как ты?»", a:[
+  ["Сердце подпрыгнуло. Всё простила ещё до того, как дочитала","kach"],
+  ["Спрашиваешь, что случилось. Вдруг ему плохо и нужна помощь","spas"],
+  ["«Привет. Нормально». И внутри ничего не шевелится","zamor"],
+  ["Ответишь, когда сама решишь. И с условиями","kontr"]]},
+ {q:"Подруга говорит: «Да он просто не умеет писать, все мужики такие»", a:[
+  ["«Я его научу. Он просто не знает, как бывает по-другому»","spas"],
+  ["«Другим-то пишет. Значит, я для него недостаточно интересная»","narc"],
+  ["«Ну и пусть. Мне так даже проще»","zamor"],
+  ["«Значит, буду писать я. И разговор пойдёт как надо»","kontr"]]},
+ {q:"Он зовёт на свидание завтра. Первая мысль?", a:[
+  ["А вдруг вживую всё окажется не так? Сначала ещё присмотрюсь","skan"],
+  ["Ура! Хотя стоп. А нужно ли мне это вообще?","kach"],
+  ["Место и время выберу сама. Так надёжнее","kontr"],
+  ["Посмотрим. Ещё надо понять, дотягивает ли он","obesc"]]}
+];
+
+/* Тексты результатов. Цитаты метода - из канала Инны (посты 704, 710, 712, 717-723, 727, 728, 730, 731) */
+const R = {
+ tsep:{month:"Любить друг друга и не сойти с ума", club:"как любить и не жить от сообщения до сообщения", name:"Сериал за пять минут", arch:"тревожно-цепляющуюся",
+  joke:"Перечитай переписку ещё сорок раз. На сорок первый он точно напишет. А если нет, есть проверенный способ: поставь на аватарку его фото. Выйдет на связь сразу, хотя бы спросить «это что???»",
+  look:"Он не ответил несколько часов, а у тебя внутри уже не пауза, а целый сериал. Написал суше обычного, и это читается не как его настроение, а как угроза отношениям. Ты уже не в контакте с мужчиной. Ты в контакте со своей тревогой о нём",
+  why:"Нервная система до сих пор воспринимает любовь не как спокойную близость, а как хрупкую связь, которую можно потерять в любой момент. Поэтому сильнее всего тебя «трясёт» рядом с неясными и переменчивыми. И кажется: раз так трясёт, значит, это очень важно. Хотя трясёт не от любви, а от страха потерять контакт",
+  todo:"Работать здесь нужно не с тем, как «не цепляться», а с системой, которая делает любовь тревожной. Эта архитектура не делает тебя слабой и «неправильной для любви»",
+  step:"В следующий раз, когда он молчит, спроси себя: «Я сейчас думаю о нём или о том, что могу его потерять?»"},
+ skan:{month:"Мужской заповедник", club:"как смотреть на мужчин с аппетитом, а не с подозрением", name:"Детектив в переписке", arch:"тревожно-сканирующую",
+  joke:"Проверь его по всем базам: «был в сети», лайки, подписки, кому ставит сердечки. Составь отчёт страниц на двенадцать и отправь с подписью «объяснись». Напишет обязательно. Правда, один раз",
+  look:"Ты не пишешь по десять сообщений и не бегаешь за ним. Зато всё время проверяешь: что он имел в виду, не врёт ли, не началось ли уже отдаление, не пропустила ли ты красный флаг",
+  why:"Ты называешь это «я просто вижу глубже» и «я уже обжигалась». Часть того, что ты замечаешь, правда. Но близость здесь не расслабляет, а делает уязвимой, а уязвимость почти то же самое, что опасность. И выматываешься ты не от мужчин, а от собственной непрерывной аналитики в любви",
+  todo:"Живой мужчина всегда где-то не так ответит, где-то устанет, где-то не догадается. Это ещё не сигнал будущей боли. Пока каждое колебание читается как угроза, связь просто не успевает развернуться",
+  step:"Возьми одну переписку и не расследуй её. Заметила «сигнал»? Запиши и отложи до встречи вживую"},
+ zamor:{month:"Раздень меня до нежности", club:"про близость, которая не перегружает, а будит", name:"Стекло опускается", arch:"избегающе-замороженную",
+  joke:"Ничего не делай. У тебя и так отлично получается. Он напишет, а ты через три дня ответишь «ой, не видела». Классика",
+  look:"Сначала легко и приятно. А когда он начинает относиться серьёзно, отвечать становится тяжело, отклик пропадает, хочется дистанции. И ты думаешь: «Ну, значит, не мой». Как будто внутри опускается стекло",
+  why:"Для твоей системы близость быстро становится перегрузкой: слишком много контакта, ожиданий, чужого присутствия. Психика не цепляется, а замирает. Ты не холодная. Холодный человек не хочет. А замороженный хочет, но система выключает доступ к этому желанию, когда оно становится слишком реальным",
+  todo:"Уговаривать себя «открыться» бесполезно, тело принимает решение раньше головы. Работа идёт с глубинной связкой «близость = перегрузка», чтобы контакт перестал ощущаться вторжением",
+  step:"Заметь момент, когда в переписке становится «душно». Что он написал прямо перед этим?"},
+ obesc:{month:"Хочу мужа. Характер оставлю себе", club:"как узнать достойного, когда он уже рядом", name:"Хороший, но не мой", arch:"избегающе-обесценивающую",
+  joke:"Оставь ему отзыв, как на маркетплейсе: «Мужчина в целом хороший, пишет вовремя, но три звезды. Простоват». Ответит в тот же вечер. Скорее всего, с претензией",
+  look:"Он пишет без игр, не исчезает, не устраивает эмоциональное казино с «доброе утро» раз в три дня. И тут внутри начинается: «простоват», «нет искры», «не так шутит», «что-то не цепляет»",
+  why:"Доступный мужчина может стать важным. А важный мужчина это уже уязвимость: его можно потерять, от него может быть больно. И психика делает умный защитный ход, начинает искать недостатки. Не потому что он плохой, а потому что его значимость стала опасной",
+  todo:"Снижать требования не надо. Важно увидеть, где у тебя реальный вкус, а где защита от значимости: не уничтожаешь ли ты ценность мужчины ровно тогда, когда он начинает становиться важным",
+  step:"Когда в следующий раз напишешь подруге «он какой-то простой», допиши три вещи, которые он делает хорошо"},
+ kach:{month:"Любовь зла. Но я-то не дура", club:"про любовные зависимости и качели, с которых пора сойти", name:"Качели", arch:"дезорганизованно-качельную",
+  joke:"Удали его. Восстанови. Снова удали. Выложи в сторис песню про разбитое сердце и через час убери. Он запутается и напишет «ты чего?». Ты тоже не знаешь, чего",
+  look:"Когда он далеко, тянет. Когда близко, душно. Пропал, и ты места себе не находишь. Вернулся, и через пару дней уже хочется сбежать. Спокойная переписка кажется пресной",
+  why:"Мозг выбирает знакомое, а не лучшее. Если он привык к эмоциональным качелям, именно их он называет «химией», а спокойный мужчина «не цепляет». Сегодня он написал, и мозг сорвал маленький дофаминовый джекпот. Это не любовь, это воспроизведение знакомой модели",
+  todo:"Это не судьба, а конфигурация. Пока она не перестроена, можно встретить десять нормальных мужчин и пройти мимо каждого",
+  step:"Заметь, в какой момент тебе хочется переписку «встряхнуть»: пропасть, удалить, написать резкое. Что было за минуту до этого?"},
+ spas:{month:"Вкусно жить не запретишь", club:"как перестать реанимировать мужчин и начать получать удовольствие самой", name:"Эмоциональная реанимация", arch:"дезорганизованно-спасательную",
+  joke:"Отправь ему список хороших психологов, витамины и плейлист для настроения. Напишет обязательно. Попросит ещё",
+  look:"В переписке больше всего его: его настроение, его сложный период, его прошлое. Ты понимаешь, поддерживаешь и ждёшь, когда он оттает. Влюбляешься немного не в него, а в того, кем он мог бы стать",
+  why:"Любовь здесь связана не с взаимностью, а с нужностью. Психика говорит: «Вот здесь я нужна». И ты начинаешь любить не связь двух взрослых людей, а задачу по восстановлению другого человека. Спасательство очень красиво маскируется под глубину и эмпатию",
+  todo:"Любовь это не только понимать чужую боль. Любовь это ещё и быть выбранной. Не обслуживать чужую неготовность и не платить своей жизнью за его потенциал",
+  step:"Пролистай последние 20 сообщений и посчитай: сколько про него, сколько про тебя. Он тебя видит? Он в тебя вкладывается?"},
+ kontr:{month:"Сообщники по хулиганству", club:"как разделить с мужчиной не только ответственность за жизнь, но и удовольствие от неё", name:"Мне проще самой", arch:"контролирующе-доминирующую",
+  joke:"Пришли ему график: когда писать, сколько слов, какие смайлики. Внизу подпись «согласовано». Будет писать первым. Строго по графику",
+  look:"Ты сама держишь темп, сама решаешь, когда отвечать, сама предлагаешь, где встретиться. Сама быстрее, сама точнее, сама надёжнее. А потом удивляешься, почему он ничего не проявляет",
+  why:"Когда-то быть сильной было безопаснее, чем зависеть, а контролировать надёжнее, чем ждать помощи. Внутри живёт связка: отпущу контроль, и всё развалится, попрошу, и мне откажут. И рядом мужчина либо сдувается, либо начинает бороться, потому что для его силы не остаётся места",
+  todo:"Это не про «стань мягче» и не про игру в слабую женщину. Задача отделить силу как ресурс от силы как брони, чтобы быть сильной и при этом не держать на себе всё",
+  step:"В ближайшей переписке оставь ему один ход: не предлагай время и место встречи. Посмотри, что он сделает сам"},
+ narc:{month:"Неприлично желанная", club:"как чувствовать себя желанной без его сообщений и лайков", name:"Сообщение как оценка", arch:"нарциссически-компенсаторную",
+  joke:"Выложи сторис в вечернем платье, на фоне моря, с котёнком и дипломом в руках. Он, может, и не напишет. Зато лайкнут все остальные",
+  look:"Каждое его сообщение как оценка тебе. Написал, значит, ты чего-то стоишь. Промолчал, и внутри уже «я недостаточно интересная». Через мужчину ты пытаешься почувствовать: «Я ценная, особенная, выбранная»",
+  why:"В этой архитектуре отношения становятся способом закрыть дефицит ценности, значимости, восхищения. Психика так защищается от того, чтобы не провалиться в ощущение собственной недостаточности",
+  todo:"Пока ценность выдаёт мужчина, любое его молчание бьёт по самооценке. Работа идёт не с ним, а с тем, откуда у тебя берётся ощущение, что ты ценная",
+  step:"Заметь, что ты думаешь о себе, когда он молчит. Если «я хуже», значит, его сообщения решают, сколько ты стоишь. Это и есть точка для работы"}
+};
+
+/* ===== ЛОГИКА ===== */
+const $ = s => document.querySelector(s);
+let i = 0, answers = [];
+const show = id => { document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on')); $(id).classList.add('on'); window.scrollTo({top:0,behavior:'smooth'}); };
+const goal = name => { try{ if(window.ym && window.YM_ID) ym(window.YM_ID,'reachGoal',name); }catch(e){} };
+
+function renderQ(){
+  const q = Q[i];
+  $('#barFill').style.width = (i/Q.length*100)+'%';
+  $('#qn').textContent = 'Вопрос '+(i+1)+' из '+Q.length;
+  $('#back').style.visibility = i ? 'visible' : 'hidden';
+  const chat = $('#chat'), opts = $('#opts');
+  opts.innerHTML = ''; opts.classList.remove('lock');
+  chat.innerHTML = '<div class="from"><img src="img/avatar.jpg" alt="">Инна</div><div class="typing" aria-label="печатает"><i></i><i></i><i></i></div>';
+  setTimeout(()=>{
+    chat.innerHTML = '<div class="from"><img src="img/avatar.jpg" alt="">Инна</div><div class="bub"></div>';
+    chat.querySelector('.bub').textContent = q.q;
+    q.a.forEach((a,k)=>{
+      const b = document.createElement('button');
+      b.className='opt'; b.textContent=a[0]; b.style.animationDelay=(k*70)+'ms';
+      b.onclick=()=>pick(k,b);
+      opts.appendChild(b);
+    });
+  }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650);
+}
+function pick(k,b){
+  const opts = $('#opts'); if(opts.classList.contains('lock')) return;
+  opts.classList.add('lock'); b.classList.add('picked');
+  answers[i] = Q[i].a[k][1];
+  setTimeout(()=>{ i++; if(i<Q.length) renderQ(); else finish(); }, 380);
+}
+function score(){
+  const s = {}; ORDER.forEach(k=>s[k]=0);
+  answers.forEach(a=>s[a]++);
+  const max = Math.max(...Object.values(s));
+  const top = ORDER.filter(k=>s[k]===max);
+  if(top.length===1) return top[0];
+  for(let j=answers.length-1;j>=0;j--) if(top.includes(answers[j])) return answers[j];
+  return top[0];
+}
+function lichkaUrl(){ return LICHKA ? 'https://t.me/'+LICHKA.replace('@','') : KANAL; }
+function esc(t){ const d=document.createElement('div'); d.textContent=t; return d.innerHTML; }
+function finish(){
+  $('#barFill').style.width='100%';
+  const key = score(), r = R[key];
+  goal('result'); goal('result_'+key);
+  $('#result').innerHTML = `
+   <div class="card joke">
+     <span class="pill">Совет, который лучше не повторять 🙈</span>
+     <p>${esc(r.joke)}</p>
+     <p class="note">Это шутка. Серьёзное ниже 👇</p>
+   </div>
+   <div class="card serious">
+     <img class="ph" src="img/kostyum-3.jpg" alt="Инна Миррев, психолог" loading="lazy">
+     <span class="pill soft">А если серьёзно</span>
+     <h2>Твой сценарий: «${esc(r.name)}»</h2>
+     <p class="arch">В системе Мирред это похоже на ${esc(r.arch)} архитектуру выбора</p>
+     <h3>Как это выглядит в переписке</h3>
+     <p class="quote">${esc(r.look)}</p>
+     <h3>Почему так</h3>
+     <p>${esc(r.why)}</p>
+     <h3>Что с этим делать</h3>
+     <p>${esc(r.todo)}</p>
+     <p class="step"><span style="color:var(--pink2)">Шаг на эту неделю</span><br>${esc(r.step)}</p>
+     <p class="bridge">Одним шагом сценарий не переписать. В моём клубе «Жадная до жизни» для этого будет месяц «${esc(r.month)}»: ${esc(r.club)}</p>
+   </div>
+   <div class="card duo">
+     <img src="img/kostyum-1.jpg" alt="Инна Миррев" loading="lazy">
+     <p class="boundary">Важно: тест показывает, какой сценарий включается у тебя в переписке. Архитектуру выбора целиком видно не по одному мужчине, а по тому, что у тебя повторяется в любви. В системе Мирред 8 архитектур, и у каждой своя логика</p>
+   </div>
+   <div class="card cta">
+     <img class="ph" src="img/kostyum-2.jpg" alt="Инна Миррев" loading="lazy" style="object-position:50% 20%">
+     <span class="pill">Скоро открытие</span>
+     <h2>Жадная до жизни</h2>
+     <p class="arch">Авторский женский клуб Инны Миррев. Для женщин, которым мало просто нормальной жизни</p>
+     <p>А теперь честно, Любушечки. Одной жизни преступно мало, чтобы тратить её на гипнотизирование «был в сети». Хочется жадности до ощущений, от которых мурашки. До разговоров, которые не хочется заканчивать. До объятий, из которых не хочется выбираться</p>
+     <p style="margin-top:14px">Каждый месяц одна большая тема. Например:</p>
+     <ul class="months">
+       <li>Неприлично желанная</li>
+       <li>Мужской заповедник</li>
+       <li>Хочу мужа. Характер оставлю себе</li>
+       <li>Любовь зла. Но я-то не дура</li>
+       <li>Раздень меня до нежности</li>
+       <li>Дорогая моя жизнь</li>
+     </ul>
+     <p>Внутри будут прямые эфиры со мной и разборы ваших историй, «Сокровищница Миррев» с практиками и медитациями и женщины, которым тоже мало. Подруги и сообщницы по хулиганству</p>
+     <p class="slogan">Неприлично большой аппетит к жизни. И никаких диет</p>
+     <p class="step" style="margin:4px 0 14px">3 990 ₽ в месяц. Клуб готовится к открытию, первые 10 участниц зайдут на особых условиях</p>
+     <p style="margin-bottom:12px">Напиши мне в личные сообщения слово, и ты узнаешь об открытии одной из первых:</p>
+     <div class="word"><b>${CODE_WORD}</b><button id="copyWord">Скопировать</button></div>
+     <a class="btn" id="toLichka" href="${lichkaUrl()}" target="_blank" rel="noopener">Написать Инне в Telegram</a>
+   </div>
+   <div class="row">
+     <button class="btn ghost" id="share">Отправить тест подруге</button>
+   </div>
+   <div class="row">
+     <button class="btn ghost" id="again">Пройти заново</button>
+   </div>
+   <p class="end">Ну вот, тебе уже написали первой 😉</p>`;
+  show('#result');
+  $('#copyWord').onclick = ()=>copy(CODE_WORD,'Слово скопировано');
+  $('#toLichka').onclick = ()=>{ goal('lichka'); copy(CODE_WORD,'Слово '+CODE_WORD+' скопировано, вставь в сообщение'); };
+  $('#share').onclick = share;
+  $('#again').onclick = ()=>{ i=0; answers=[]; show('#quiz'); renderQ(); };
+}
+function toast(t){ const el=$('#toast'); el.textContent=t; el.classList.add('on'); setTimeout(()=>el.classList.remove('on'),2200); }
+function copy(t,msg){
+  const done=()=>toast(msg);
+  if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,done); else done();
+}
+function share(){
+  goal('share');
+  const data={title:'Почему он не пишет первым?',text:'Прошла тест, это прям про меня 😅 Пройди тоже',url:location.href.split('#')[0]};
+  if(navigator.share) navigator.share(data).catch(()=>{}); else copy(data.url,'Ссылка скопирована');
+}
+$('#go').onclick = ()=>{ goal('start'); show('#quiz'); renderQ(); };
+$('#back').onclick = ()=>{ if(i>0){ i--; answers.length=i; renderQ(); } };
+</script>
+</body>
+</html>
