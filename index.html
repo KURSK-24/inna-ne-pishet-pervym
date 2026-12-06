@@ -316,7 +316,7 @@ function score(){
   for(let j=answers.length-1;j>=0;j--) if(top.includes(answers[j])) return answers[j];
   return top[0];
 }
-function lichkaUrl(){ return LICHKA ? 'https://t.me/'+LICHKA.replace('@','') : KANAL; }
+function lichkaUrl(){ return LICHKA ? 'https://t.me/'+LICHKA.replace('@','')+'?text='+encodeURIComponent(CODE_WORD) : KANAL; }
 function esc(t){ const d=document.createElement('div'); d.textContent=t; return d.innerHTML; }
 function finish(){
   $('#barFill').style.width='100%';
@@ -348,7 +348,7 @@ function finish(){
    </div>
    <div class="card cta">
      <img class="ph" src="img/kostyum-2.jpg" alt="Инна Миррев" loading="lazy" style="object-position:50% 20%">
-     <span class="pill">Скоро открытие</span>
+     <span class="pill">Набираю первых участниц</span>
      <h2>Жадная до жизни</h2>
      <p class="arch">Авторский женский клуб Инны Миррев. Для женщин, которым мало просто нормальной жизни</p>
      <p>А теперь честно, Любушечки. Одной жизни преступно мало, чтобы тратить её на гипнотизирование «был в сети». Хочется жадности до ощущений, от которых мурашки. До разговоров, которые не хочется заканчивать. До объятий, из которых не хочется выбираться</p>
@@ -363,10 +363,10 @@ function finish(){
      </ul>
      <p>Внутри будут прямые эфиры со мной и разборы ваших историй, «Сокровищница Миррев» с практиками и медитациями и женщины, которым тоже мало. Подруги и сообщницы по хулиганству</p>
      <p class="slogan">Неприлично большой аппетит к жизни. И никаких диет</p>
-     <p class="step" style="margin:4px 0 14px">3 990 ₽ в месяц. Клуб готовится к открытию, первые 10 участниц зайдут на особых условиях</p>
-     <p style="margin-bottom:12px">Напиши мне в личные сообщения слово, и ты узнаешь об открытии одной из первых:</p>
+     <p class="step" style="margin:4px 0 14px">3 990 ₽ в месяц. Первым десяти участницам я лично от себя отправлю бонусные условия</p>
+     <p style="margin-bottom:12px">Пиши мне в личку слово КЛУБ, и я пришлю ссылку на оплату:</p>
      <div class="word"><b>${CODE_WORD}</b><button id="copyWord">Скопировать</button></div>
-     <a class="btn" id="toLichka" href="${lichkaUrl()}" target="_blank" rel="noopener">Написать Инне в Telegram</a>
+     <a class="btn" id="toLichka" href="${lichkaUrl()}" target="_blank" rel="noopener">Написать Инне «КЛУБ»</a>
    </div>
    <div class="row">
      <button class="btn ghost" id="share">Отправить тест подруге</button>
