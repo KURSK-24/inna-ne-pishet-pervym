@@ -2,107 +2,98 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Почему он не пишет первым? Тест Инны Миррев</title>
 <meta name="description" content="Тест на 2 минуты: какой сценарий включается у тебя в переписке и что с ним делать. Инна Миррев, психолог">
 <meta property="og:title" content="Почему он не пишет первым? Тест на 2 минуты">
 <meta property="og:description" content="Смешной совет, который лучше не повторять, и серьёзный разбор: какой сценарий включается у тебя в переписке">
+<meta property="og:image" content="https://kursk-24.github.io/inna-ne-pishet-pervym/img/fata.jpg">
 <meta name="theme-color" content="#121019">
+<link rel="preload" as="image" href="img/fata.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,800;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#121019; --bg2:#1b1824; --card:#221e2d; --line:#332d40;
+  --bg:#121019; --card:#221e2d; --line:#332d40;
   --ink:#f6f1f4; --mute:#b7adbd; --dim:#8a8092;
   --pink:#ff4f87; --pink2:#ff7aa5; --pinkbg:rgba(255,79,135,.14);
-  --in:#2b2638; --out:#ff4f87;
-  --r:20px; --ease:cubic-bezier(.23,1,.32,1);
+  --in:#2b2638; --ease:cubic-bezier(.23,1,.32,1);
 }
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:500 17px/1.55 Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:100vh;
+body{background:var(--bg);color:var(--ink);font:500 16px/1.45 Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   background-image:radial-gradient(120% 60% at 80% -10%,rgba(255,79,135,.16),transparent 60%),radial-gradient(90% 50% at -10% 110%,rgba(120,90,200,.12),transparent 60%);background-attachment:fixed}
-.wrap{max-width:560px;margin:0 auto;padding:20px 18px 48px}
-h1,h2,h3{font-weight:800;line-height:1.15;text-wrap:balance;letter-spacing:-.01em}
+.app{max-width:480px;margin:0 auto;padding:14px 16px 18px}
+h1,h2{font-weight:800;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
 p{text-wrap:pretty}
-.who{display:flex;gap:12px;align-items:center;margin-bottom:26px}
-.ava{flex:0 0 58px;width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--pink);background:#000}
-.from{display:flex;align-items:center;gap:8px}
-.from img{width:28px;height:28px;border-radius:50%;object-fit:cover}
-.ph{display:block;width:calc(100% + 40px);margin:-22px -20px 18px;height:300px;object-fit:cover;object-position:50% 12%;border-radius:var(--r) var(--r) 0 0;background:#d9c7b4}
-.duo{display:grid;grid-template-columns:38% minmax(0,1fr);gap:16px;align-items:center}
-.duo img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 0;border-radius:14px;background:#d9c7b4}
-.who b{display:block;font-weight:700;font-size:15px;line-height:1.3}
-.who span{display:block;font-size:13px;color:var(--mute);line-height:1.35}
-.pill{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:10px}
-.pill.soft{background:var(--pinkbg);color:var(--pink2)}
 .screen{display:none}
-.screen.on{display:block;animation:rise .45s var(--ease) both}
-@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-
-/* старт */
-.status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);margin-bottom:18px}
-.status i{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.15)}
-.hero{display:block;width:100%;height:240px;object-fit:cover;object-position:50% 22%;border-radius:var(--r);margin:4px 0 20px;background:#0b0b10}
-#start h1{font-size:clamp(34px,9vw,46px);margin:14px 0 8px}
-.aside{font-style:italic;color:var(--mute);font-size:16px;margin-bottom:22px}
-.lead{font-size:17px;color:var(--ink);margin-bottom:12px}
-.lead + .lead{color:var(--mute)}
-.btn{display:block;width:100%;border:0;cursor:pointer;font:800 18px/1 Montserrat,system-ui,sans-serif;color:#fff;background:var(--pink);padding:20px 22px;border-radius:16px;text-align:center;text-decoration:none;transition:transform .16s var(--ease),background .2s}
+.screen.on{display:block;animation:rise .4s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pill{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:9px}
+.btn{display:block;width:100%;border:0;cursor:pointer;font:800 17px/1 Montserrat,system-ui,sans-serif;color:#fff;background:var(--pink);padding:18px 20px;border-radius:15px;text-align:center;text-decoration:none;transition:transform .16s var(--ease),background .2s}
 .btn:active{transform:scale(.97)}
 .btn:hover{background:#ff3d79}
-.btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink);font-weight:600;font-size:16px;padding:16px}
-.fine{font-size:13px;color:var(--dim);text-align:center;margin-top:14px}
+.link{background:none;border:0;color:var(--dim);font:500 14px Montserrat,sans-serif;cursor:pointer;padding:8px 4px}
 
-/* вопросы */
-.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin:4px 0 8px}
-.bar b{display:block;height:100%;width:0;background:var(--pink);border-radius:6px;transition:width .5s var(--ease)}
-.qn{font-size:13px;color:var(--dim);margin-bottom:22px}
-.chat{display:flex;flex-direction:column;gap:10px;min-height:120px}
-.from{font-size:13px;color:var(--dim);margin-left:2px}
-.bub{align-self:flex-start;max-width:92%;background:var(--in);border-radius:20px 20px 20px 6px;padding:14px 17px;font-weight:600;font-size:18px;line-height:1.4}
-.typing{align-self:flex-start;background:var(--in);border-radius:20px 20px 20px 6px;padding:16px 18px;display:flex;gap:5px}
-.typing i{width:8px;height:8px;border-radius:50%;background:var(--mute);animation:dot 1s infinite}
+/* старт */
+.status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.status i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.15)}
+#start .pill{margin-top:14px}
+#start h1{font-size:clamp(30px,8.6vw,40px);margin:10px 0 14px}
+.who{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:14px}
+.who img{width:132px;height:132px;border-radius:18px;display:block;background:#000}
+.who b{display:block;font-weight:800;font-size:16px;line-height:1.25}
+.who span{display:block;font-size:13px;color:var(--mute);line-height:1.35;margin-top:3px}
+.who em{display:block;font-size:13px;color:var(--pink2);margin-top:8px;line-height:1.35}
+.lead{font-size:16px;margin-bottom:16px}
+.fine{font-size:12px;color:var(--dim);text-align:center;margin-top:10px}
+
+/* шапка чата */
+.head{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.head img{width:40px;height:40px;border-radius:50%;display:block;border:2px solid var(--pink)}
+.head b{display:block;font-size:15px;font-weight:800;line-height:1.2}
+.head span{display:block;font-size:12px;color:#3ddc84}
+.head span.t{color:var(--pink2)}
+.bar{height:5px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:6px}
+.bar b{display:block;height:100%;width:0;background:var(--pink);border-radius:5px;transition:width .5s var(--ease)}
+.qn{font-size:12px;color:var(--dim);margin-bottom:12px}
+.chat{display:flex;flex-direction:column;gap:8px}
+.bub{align-self:flex-start;max-width:94%;background:var(--in);border-radius:18px 18px 18px 6px;padding:11px 14px;font-size:15.5px;line-height:1.45;animation:rise .35s var(--ease) both}
+.bub.q{font-weight:700;font-size:17px;line-height:1.35}
+.bub .lbl{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--pink2);margin-bottom:4px}
+.bub h2{font-size:22px;margin:2px 0 4px}
+.bub .arch{font-size:13px;color:var(--pink2)}
+.bub .step{display:block;background:var(--pinkbg);border-radius:12px;padding:9px 11px;margin-top:9px;font-weight:600}
+.bub .bridge{display:block;margin-top:9px;color:var(--pink2);font-weight:600}
+.bub ul{list-style:none;margin-top:4px}
+.bub li{font-weight:700;font-style:italic;padding:2px 0 2px 16px;position:relative}
+.bub li:before{content:"";position:absolute;left:1px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--pink)}
+.bub .slogan{display:block;font-weight:800;font-size:17px;line-height:1.25;margin-bottom:6px}
+.photo{align-self:flex-start;display:block;height:140px;width:auto;border-radius:14px;background:#d9c7b4;animation:rise .35s var(--ease) both}
+.typing{align-self:flex-start;background:var(--in);border-radius:18px 18px 18px 6px;padding:14px 16px;display:flex;gap:5px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:dot 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
 @keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
-.opts{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin-top:22px}
-.opt{max-width:92%;text-align:left;border:1.5px solid rgba(255,79,135,.55);background:transparent;color:var(--ink);font:500 16px/1.4 Montserrat,system-ui,sans-serif;padding:13px 16px;border-radius:20px 20px 6px 20px;cursor:pointer;transition:background .18s,transform .16s var(--ease),border-color .18s;opacity:0;animation:rise .4s var(--ease) both}
+.opts{display:flex;flex-direction:column;align-items:flex-end;gap:8px;margin-top:14px}
+.opt{max-width:94%;text-align:left;border:1.5px solid rgba(255,79,135,.55);background:transparent;color:var(--ink);font:500 15px/1.35 Montserrat,system-ui,sans-serif;padding:11px 14px;border-radius:18px 18px 6px 18px;cursor:pointer;transition:background .18s,transform .16s var(--ease),border-color .18s;opacity:0;animation:rise .4s var(--ease) both}
 .opt:hover{border-color:var(--pink)}
 .opt:active{transform:scale(.97)}
-.opt.picked{background:var(--out);border-color:var(--out);color:#fff}
+.opt.picked{background:var(--pink);border-color:var(--pink);color:#fff}
 .opts.lock .opt:not(.picked){opacity:.25 !important;pointer-events:none}
-.back{background:none;border:0;color:var(--dim);font:500 14px Montserrat,sans-serif;margin-top:22px;cursor:pointer;padding:6px 0}
-
-/* результат */
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;margin-bottom:14px}
-.joke p{font-size:17px;margin-top:12px}
-.joke .note{font-size:13px;color:var(--dim);font-style:italic;margin-top:10px}
-.serious h2{font-size:clamp(28px,7.5vw,36px);margin:12px 0 6px}
-.arch{font-size:14px;color:var(--pink2);margin-bottom:6px}
-.serious h3{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:22px 0 8px;font-weight:700}
-.serious p{font-size:16.5px}
-.quote{border-left:3px solid var(--pink);padding:2px 0 2px 14px;color:var(--ink)}
-.step{background:var(--pinkbg);border-radius:14px;padding:14px 16px;margin-top:10px;font-weight:600}
-.boundary{font-size:15px;color:var(--mute)}
-.months li{font-weight:700;font-style:italic}
-.slogan{font-weight:800;font-size:clamp(20px,5.5vw,24px);line-height:1.2;margin:18px 0 12px;text-wrap:balance}
-.bridge{margin-top:16px;font-size:16px;color:var(--pink2);font-weight:600}
-.cta{background:linear-gradient(160deg,#2c2034,#221e2d);border-color:rgba(255,79,135,.35)}
-.cta h2{font-size:clamp(24px,6.5vw,30px);margin:10px 0 10px}
-.cta ul{list-style:none;margin:12px 0 18px}
-.cta li{position:relative;padding-left:22px;margin-bottom:8px;font-size:16px}
-.cta li:before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--pink)}
-.word{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--bg);border:1.5px dashed rgba(255,79,135,.6);border-radius:14px;padding:12px 14px;margin-bottom:14px}
-.word b{font-size:24px;letter-spacing:.12em;color:var(--pink2)}
-.word button{border:0;background:var(--line);color:var(--ink);font:600 14px Montserrat,sans-serif;padding:9px 12px;border-radius:10px;cursor:pointer}
-.row{display:flex;gap:10px;margin-top:10px}
-.row .btn{flex:1}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#fff;color:#121019;font-weight:600;font-size:14px;padding:10px 16px;border-radius:12px;opacity:0;transition:.25s var(--ease);pointer-events:none}
+.act{margin-top:14px;opacity:0;animation:rise .4s var(--ease) .15s both}
+.dots{display:flex;gap:6px;justify-content:center;margin:0 0 10px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--pink)}
+.word{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px dashed rgba(255,79,135,.6);border-radius:14px;padding:9px 12px;margin-top:12px}
+.word b{font-size:22px;letter-spacing:.12em;color:var(--pink2)}
+.word button{border:0;background:var(--line);color:var(--ink);font:600 13px Montserrat,sans-serif;padding:8px 11px;border-radius:9px;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 10px;margin-top:6px}
+.row .link{font-size:13.5px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:#fff;color:#121019;font-weight:600;font-size:14px;padding:10px 16px;border-radius:12px;opacity:0;transition:.25s var(--ease);pointer-events:none;z-index:9}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-.end{text-align:center;color:var(--dim);font-size:14px;margin-top:22px}
-@media (min-width:700px){.wrap{padding-top:44px}}
-@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.opt{opacity:1}}
+@media (max-height:700px){.app{padding:8px 14px 10px}.dots{margin-bottom:6px}.bub .step,.bub .bridge{margin-top:6px}.chat{gap:6px}.photo{height:96px}.bub{font-size:14.5px;padding:9px 12px}.bub h2{font-size:19px}.btn{padding:15px 18px}.head{padding-bottom:8px;margin-bottom:8px}.head img{width:34px;height:34px}.act{margin-top:10px}.opt{font-size:14px;padding:9px 12px}.bub.q{font-size:16px}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.opt,.act{opacity:1}}
 </style>
 <!-- Yandex.Metrika counter -->
 <script>
@@ -140,45 +131,37 @@ ym(114912805, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true,
 <!-- /Yandex.Metrika counter -->
 </head>
 <body>
-<div class="wrap">
-  <div class="who">
-    <img class="ava" src="img/avatar.jpg" alt="Инна Миррев" width="58" height="58">
-    <div><b>Инна Миррев</b><span>семейный психолог-сексолог, кандидат психологических наук</span></div>
-  </div>
+<div class="app">
 
-  <!-- СТАРТ -->
   <section id="start" class="screen on">
     <div class="status"><i></i>он был в сети 5 минут назад</div>
     <span class="pill">Тест на 2 минуты</span>
     <h1>Почему он не пишет первым?</h1>
-    <p class="aside">(смеяться можно, в конце будет серьёзно и немножко неприлично)</p>
-    <img class="hero" src="img/fata.jpg" alt="Инна Миррев в фате и короне">
-    <p class="lead">Любушечки мои, пока ты гипнотизируешь его «был в сети», жизнь проходит мимо. Давай посмотрим, что в это время происходит с тобой</p>
-    <p class="lead">7 вопросов про переписку. В конце совет, который лучше не повторять, честный разбор твоего сценария и одно неприличное предложение</p>
-    <button class="btn" id="go" style="margin-top:22px">Начать тест</button>
+    <div class="who">
+      <img src="img/fata.jpg" alt="Инна Миррев в фате и короне" width="132" height="132">
+      <div><b>Инна Миррев</b><span>семейный психолог-сексолог, кандидат психологических наук</span><em>(смеяться можно, в конце будет серьёзно и немножко неприлично)</em></div>
+    </div>
+    <p class="lead">Любушечки мои, пока ты гипнотизируешь его «был в сети», жизнь проходит мимо. 7 вопросов про переписку, совет, который лучше не повторять, и честный разбор твоего сценария</p>
+    <button class="btn" id="go">Начать тест</button>
     <p class="fine">Ответы никуда не отправляются. Результат только у тебя на экране</p>
   </section>
 
-  <!-- ВОПРОСЫ -->
-  <section id="quiz" class="screen" aria-live="polite">
-    <div class="bar"><b id="barFill"></b></div>
-    <div class="qn" id="qn"></div>
+  <section id="chatScreen" class="screen">
+    <div class="head"><img src="img/avatar.jpg" alt="" width="40" height="40"><div><b>Инна Миррев</b><span id="st">в сети</span></div></div>
+    <div id="top"></div>
     <div class="chat" id="chat"></div>
-    <div class="opts" id="opts"></div>
-    <button class="back" id="back">← назад</button>
+    <div id="below"></div>
   </section>
-
-  <!-- РЕЗУЛЬТАТ -->
-  <section id="result" class="screen"></section>
 </div>
 <div class="toast" id="toast"></div>
 
 <script>
+{
 /* ===== НАСТРОЙКИ ===== */
 // Личный Telegram Инны (без @). Пока пусто, кнопка ведёт в канал
 const LICHKA = "";
 const KANAL = "https://t.me/InnaMirred_love";
-const CODE_WORD = "КЛУБ";
+const MSG = "Хочу в клуб, пришлите ссылку";
 window.YM_ID = 114912805;
 
 /* Архитектуры выбора Мирред:
@@ -238,9 +221,9 @@ const R = {
   why:"Ты называешь это «я просто вижу глубже» и «я уже обжигалась». Часть того, что ты замечаешь, правда. Но близость здесь не расслабляет, а делает уязвимой, а уязвимость почти то же самое, что опасность. И выматываешься ты не от мужчин, а от собственной непрерывной аналитики в любви",
   todo:"Живой мужчина всегда где-то не так ответит, где-то устанет, где-то не догадается. Это ещё не сигнал будущей боли. Пока каждое колебание читается как угроза, связь просто не успевает развернуться",
   step:"Возьми одну переписку и не расследуй её. Заметила «сигнал»? Запиши и отложи до встречи вживую"},
- zamor:{month:"Раздень меня до нежности", club:"про близость, которая не перегружает, а будит", name:"Стекло опускается", arch:"избегающе-замороженную",
+ zamor:{month:"Раздень меня до нежности", club:"про близость, которая не перегружает, а будит", name:"Ничего не чувствую", arch:"избегающе-замороженную",
   joke:"Ничего не делай. У тебя и так отлично получается. Он напишет, а ты через три дня ответишь «ой, не видела». Классика",
-  look:"Сначала легко и приятно. А когда он начинает относиться серьёзно, отвечать становится тяжело, отклик пропадает, хочется дистанции. И ты думаешь: «Ну, значит, не мой». Как будто внутри опускается стекло",
+  look:"Сначала легко и приятно. А когда он начинает относиться серьёзно, отвечать становится тяжело, отклик пропадает, хочется дистанции. И ты думаешь: «Ну, значит, не мой». А внутри тишина: «я ничего не чувствую»",
   why:"Для твоей системы близость быстро становится перегрузкой: слишком много контакта, ожиданий, чужого присутствия. Психика не цепляется, а замирает. Ты не холодная. Холодный человек не хочет. А замороженный хочет, но система выключает доступ к этому желанию, когда оно становится слишком реальным",
   todo:"Уговаривать себя «открыться» бесполезно, тело принимает решение раньше головы. Работа идёт с глубинной связкой «близость = перегрузка», чтобы контакт перестал ощущаться вторжением",
   step:"Заметь момент, когда в переписке становится «душно». Что он написал прямо перед этим?"},
@@ -277,122 +260,85 @@ const R = {
 };
 
 /* ===== ЛОГИКА ===== */
+window.__Q = typeof Q!=="undefined" ? Q : null;
 const $ = s => document.querySelector(s);
-let i = 0, answers = [];
-const show = id => { document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on')); $(id).classList.add('on'); window.scrollTo({top:0,behavior:'smooth'}); };
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const goal = name => { try{ if(window.ym && window.YM_ID) ym(window.YM_ID,'reachGoal',name); }catch(e){} };
+const esc = t => { const d=document.createElement('div'); d.textContent=t; return d.innerHTML; };
+let i = 0, answers = [], key = null, step = 0, timer = null;
+
+function typing(then){
+  clearTimeout(timer);
+  $('#st').textContent='печатает…'; $('#st').className='t';
+  $('#chat').innerHTML='<div class="typing" aria-label="печатает"><i></i><i></i><i></i></div>';
+  $('#below').innerHTML='';
+  timer=setTimeout(()=>{ $('#st').textContent='в сети'; $('#st').className=''; then(); }, RM?0:650);
+}
+function showChat(){ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('on')); $('#chatScreen').classList.add('on'); window.scrollTo(0,0); }
 
 function renderQ(){
-  const q = Q[i];
-  $('#barFill').style.width = (i/Q.length*100)+'%';
-  $('#qn').textContent = 'Вопрос '+(i+1)+' из '+Q.length;
-  $('#back').style.visibility = i ? 'visible' : 'hidden';
-  const chat = $('#chat'), opts = $('#opts');
-  opts.innerHTML = ''; opts.classList.remove('lock');
-  chat.innerHTML = '<div class="from"><img src="img/avatar.jpg" alt="">Инна</div><div class="typing" aria-label="печатает"><i></i><i></i><i></i></div>';
-  setTimeout(()=>{
-    chat.innerHTML = '<div class="from"><img src="img/avatar.jpg" alt="">Инна</div><div class="bub"></div>';
-    chat.querySelector('.bub').textContent = q.q;
-    q.a.forEach((a,k)=>{
-      const b = document.createElement('button');
-      b.className='opt'; b.textContent=a[0]; b.style.animationDelay=(k*70)+'ms';
-      b.onclick=()=>pick(k,b);
-      opts.appendChild(b);
-    });
-  }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650);
+  const q=Q[i];
+  $('#top').innerHTML='<div class="bar"><b style="width:'+(i/Q.length*100)+'%"></b></div><div class="qn">Вопрос '+(i+1)+' из '+Q.length+'</div>';
+  typing(()=>{
+    $('#chat').innerHTML='<div class="bub q">'+esc(q.q)+'</div>';
+    const o=document.createElement('div'); o.className='opts'; o.id='opts';
+    q.a.forEach((a,k)=>{ const b=document.createElement('button'); b.className='opt'; b.textContent=a[0]; b.style.animationDelay=(k*60)+'ms'; b.onclick=()=>pick(k,b); o.appendChild(b); });
+    $('#below').appendChild(o);
+    if(i){ const bk=document.createElement('button'); bk.className='link'; bk.textContent='← назад'; bk.onclick=()=>{ i--; answers.length=i; renderQ(); }; $('#below').appendChild(bk); }
+  });
 }
 function pick(k,b){
-  const opts = $('#opts'); if(opts.classList.contains('lock')) return;
-  opts.classList.add('lock'); b.classList.add('picked');
-  answers[i] = Q[i].a[k][1];
-  setTimeout(()=>{ i++; if(i<Q.length) renderQ(); else finish(); }, 380);
+  const o=$('#opts'); if(o.classList.contains('lock')) return;
+  o.classList.add('lock'); b.classList.add('picked'); answers[i]=Q[i].a[k][1];
+  setTimeout(()=>{ i++; if(i<Q.length) renderQ(); else finish(); }, 360);
 }
 function score(){
-  const s = {}; ORDER.forEach(k=>s[k]=0);
-  answers.forEach(a=>s[a]++);
-  const max = Math.max(...Object.values(s));
-  const top = ORDER.filter(k=>s[k]===max);
+  const s={}; ORDER.forEach(k=>s[k]=0); answers.forEach(a=>s[a]++);
+  const max=Math.max(...Object.values(s)); const top=ORDER.filter(k=>s[k]===max);
   if(top.length===1) return top[0];
   for(let j=answers.length-1;j>=0;j--) if(top.includes(answers[j])) return answers[j];
   return top[0];
 }
-function lichkaUrl(){ return LICHKA ? 'https://t.me/'+LICHKA.replace('@','')+'?text='+encodeURIComponent(CODE_WORD) : KANAL; }
-function esc(t){ const d=document.createElement('div'); d.textContent=t; return d.innerHTML; }
-function finish(){
-  $('#barFill').style.width='100%';
-  const key = score(), r = R[key];
-  goal('calc_submit'); goal('result_'+key);
-  $('#result').innerHTML = `
-   <div class="card joke">
-     <span class="pill">Совет, который лучше не повторять 🙈</span>
-     <p>${esc(r.joke)}</p>
-     <p class="note">Это шутка. Серьёзное ниже 👇</p>
-   </div>
-   <div class="card serious">
-     <img class="ph" src="img/kostyum-3.jpg" alt="Инна Миррев, психолог" loading="lazy">
-     <span class="pill soft">А если серьёзно</span>
-     <h2>Твой сценарий: «${esc(r.name)}»</h2>
-     <p class="arch">В системе Мирред это похоже на ${esc(r.arch)} архитектуру выбора</p>
-     <h3>Как это выглядит в переписке</h3>
-     <p class="quote">${esc(r.look)}</p>
-     <h3>Почему так</h3>
-     <p>${esc(r.why)}</p>
-     <h3>Что с этим делать</h3>
-     <p>${esc(r.todo)}</p>
-     <p class="step"><span style="color:var(--pink2)">Шаг на эту неделю</span><br>${esc(r.step)}</p>
-     <p class="bridge">Одним шагом сценарий не переписать. В моём клубе «Жадная до жизни» для этого будет месяц «${esc(r.month)}»: ${esc(r.club)}</p>
-   </div>
-   <div class="card duo">
-     <img src="img/kostyum-1.jpg" alt="Инна Миррев" loading="lazy">
-     <p class="boundary">Важно: тест показывает, какой сценарий включается у тебя в переписке. Архитектуру выбора целиком видно не по одному мужчине, а по тому, что у тебя повторяется в любви. В системе Мирред 8 архитектур, и у каждой своя логика</p>
-   </div>
-   <div class="card cta">
-     <img class="ph" src="img/kostyum-2.jpg" alt="Инна Миррев" loading="lazy" style="object-position:50% 20%">
-     <span class="pill">Набираю первых участниц</span>
-     <h2>Жадная до жизни</h2>
-     <p class="arch">Авторский женский клуб Инны Миррев. Для женщин, которым мало просто нормальной жизни</p>
-     <p>А теперь честно, Любушечки. Одной жизни преступно мало, чтобы тратить её на гипнотизирование «был в сети». Хочется жадности до ощущений, от которых мурашки. До разговоров, которые не хочется заканчивать. До объятий, из которых не хочется выбираться</p>
-     <p style="margin-top:14px">Каждый месяц одна большая тема. Например:</p>
-     <ul class="months">
-       <li>Неприлично желанная</li>
-       <li>Мужской заповедник</li>
-       <li>Хочу мужа. Характер оставлю себе</li>
-       <li>Любовь зла. Но я-то не дура</li>
-       <li>Раздень меня до нежности</li>
-       <li>Дорогая моя жизнь</li>
-     </ul>
-     <p>Внутри будут прямые эфиры со мной и разборы ваших историй, «Сокровищница Миррев» с практиками и медитациями и женщины, которым тоже мало. Подруги и сообщницы по хулиганству</p>
-     <p class="slogan">Неприлично большой аппетит к жизни. И никаких диет</p>
-     <p class="step" style="margin:4px 0 14px">3 990 ₽ в месяц. Первым десяти участницам я лично от себя отправлю бонусные условия</p>
-     <p style="margin-bottom:12px">Пиши мне в личку слово КЛУБ, и я пришлю ссылку на оплату:</p>
-     <div class="word"><b>${CODE_WORD}</b><button id="copyWord">Скопировать</button></div>
-     <a class="btn" id="toLichka" href="${lichkaUrl()}" target="_blank" rel="noopener">Написать Инне «КЛУБ»</a>
-   </div>
-   <div class="row">
-     <button class="btn ghost" id="share">Отправить тест подруге</button>
-   </div>
-   <div class="row">
-     <button class="btn ghost" id="again">Пройти заново</button>
-   </div>
-   <p class="end">Ну вот, тебе уже написали первой 😉</p>`;
-  show('#result');
-  $('#copyWord').onclick = ()=>copy(CODE_WORD,'Слово скопировано');
-  $('#toLichka').onclick = ()=>{ goal('lichka'); copy(CODE_WORD,'Слово '+CODE_WORD+' скопировано, вставь в сообщение'); };
-  $('#share').onclick = share;
-  $('#again').onclick = ()=>{ i=0; answers=[]; show('#quiz'); renderQ(); };
+function lichkaUrl(){ return LICHKA ? 'https://t.me/'+LICHKA.replace('@','')+'?text='+encodeURIComponent(MSG) : KANAL; }
+
+const STEPS = [
+ r=>({html:'<div class="bub"><span class="lbl">Совет, который лучше не повторять 🙈</span>'+esc(r.joke)+'</div><div class="bub">Это шутка. А теперь серьёзно 👇</div>', next:'А если серьёзно'}),
+ r=>({html:'<img class="photo" src="img/kostyum-3.jpg" alt="Инна Миррев" width="100" height="150"><div class="bub"><span class="lbl">Твой сценарий</span><h2>«'+esc(r.name)+'»</h2><span class="arch">В системе Мирред это похоже на '+esc(r.arch)+' архитектуру выбора</span></div><div class="bub"><span class="lbl">Как это выглядит в переписке</span>'+esc(r.look)+'</div>', next:'Почему так'}),
+ r=>({html:'<div class="bub"><span class="lbl">Почему так</span>'+esc(r.why)+'</div><div class="bub" style="color:var(--mute);font-size:14px">Тест показывает сценарий в переписке. Архитектуру выбора целиком видно по тому, что повторяется в любви. В системе Мирред их 8, и у каждой своя логика</div>', next:'Что с этим делать'}),
+ r=>({html:'<div class="bub"><span class="lbl">Что с этим делать</span>'+esc(r.todo)+'<span class="step">Шаг на эту неделю: '+esc(r.step.charAt(0).toLowerCase()+r.step.slice(1))+'</span></div><div class="bub"><span class="bridge" style="margin:0">Одним шагом сценарий не переписать. В моём клубе «Жадная до жизни» для этого будет месяц «'+esc(r.month)+'»: '+esc(r.club)+'</span></div>', next:'Что за клуб?'}),
+ r=>({html:'<img class="photo" src="img/kostyum-2.jpg" alt="Инна Миррев" width="100" height="150"><div class="bub"><span class="lbl">Авторский женский клуб</span><h2>Жадная до жизни</h2>Для женщин, которым мало просто нормальной жизни. Одной жизни преступно мало, чтобы тратить её на гипнотизирование «был в сети»</div><div class="bub">Внутри: прямые эфиры со мной и разборы ваших историй, «Сокровищница Миррев» с практиками и подруги, сообщницы по хулиганству</div>', next:'Как попасть'}),
+ r=>({html:'<div class="bub"><span class="lbl">Каждый месяц одна большая тема</span><ul><li>Неприлично желанная</li><li>Мужской заповедник</li><li>Хочу мужа. Характер оставлю себе</li><li>Любовь зла. Но я-то не дура</li><li>Раздень меня до нежности</li><li>Дорогая моя жизнь</li></ul></div><div class="bub"><span class="slogan">Неприлично большой аппетит к жизни. И никаких диет</span>3 990 ₽ в месяц. Первым десяти участницам я лично от себя отправлю бонусные условия. Напиши мне в личку, и я пришлю ссылку на оплату</div>', last:true})
+];
+
+function finish(){ key=score(); step=0; goal('calc_submit'); goal('result_'+key); renderStep(); }
+function renderStep(){
+  const r=R[key], s=STEPS[step](r);
+  $('#top').innerHTML='<div class="dots">'+STEPS.map((_,k)=>'<i'+(k<=step?' class="on"':'')+'></i>').join('')+'</div>';
+  typing(()=>{
+    $('#chat').innerHTML=s.html;
+    const a=document.createElement('div'); a.className='act';
+    if(!s.last){
+      a.innerHTML='<button class="btn">'+s.next+' →</button>'+(step?'<div class="row"><button class="link" id="prev">← назад</button></div>':'');
+      a.querySelector('.btn').onclick=()=>{ step++; renderStep(); };
+    } else {
+      a.innerHTML='<a class="btn" id="toLichka" href="'+lichkaUrl()+'" target="_blank" rel="noopener">Хочу в клуб</a><div class="row"><a class="link" href="'+KANAL+'" target="_blank" rel="noopener" style="text-decoration:none">Вернуться в канал</a><button class="link" id="share">Отправить подруге</button><button class="link" id="again">Пройти заново</button></div>';
+      a.querySelector('#toLichka').onclick=()=>goal('lichka');
+      a.querySelector('#share').onclick=share;
+      a.querySelector('#again').onclick=()=>{ i=0; answers=[]; renderQ(); };
+    }
+    $('#below').appendChild(a);
+    const pv=a.querySelector('#prev'); if(pv) pv.onclick=()=>{ step--; renderStep(); };
+  });
 }
 function toast(t){ const el=$('#toast'); el.textContent=t; el.classList.add('on'); setTimeout(()=>el.classList.remove('on'),2200); }
-function copy(t,msg){
-  const done=()=>toast(msg);
-  if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,done); else done();
-}
+function copy(t,msg){ const done=()=>toast(msg); try{ navigator.clipboard.writeText(t).then(done,done); }catch(e){ done(); } }
 function share(){
   goal('share');
   const data={title:'Почему он не пишет первым?',text:'Прошла тест, это прям про меня 😅 Пройди тоже',url:location.href.split('#')[0]};
   if(navigator.share) navigator.share(data).catch(()=>{}); else copy(data.url,'Ссылка скопирована');
 }
-$('#go').onclick = ()=>{ goal('start'); show('#quiz'); renderQ(); };
-$('#back').onclick = ()=>{ if(i>0){ i--; answers.length=i; renderQ(); } };
+$('#go').onclick=()=>{ goal('start'); i=0; answers=[]; showChat(); renderQ(); };
+}
 </script>
 </body>
 </html>
